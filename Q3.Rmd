@@ -26,18 +26,20 @@ combinedDataCleaned$Agebands <- cut(x = combinedDataCleaned$Age,
 
 ```{Comparison of sample and population for cases along region, gender, ageband, SES }
 
-# Only select variables of interest
-combinedDataReduced <- combinedDataCleaned |>
-  group_by(Agebands, Gender, SES, Region) |>
-  mutate("N" = count())
+# Univariate variable distributions in sample
 
-# For simplicity: Look at univariate distributions only
+## Age -> less data for small age in sample
+plot(combinedDataCleaned$Agebands)
 
-ggplot(combinedDataCleaned, aes(x = age)) +
-  geom_histogram(bins = 20, fill = "#3a86d4", colour = "white") +
-  facet_wrap(~ variable, scales = "free") +
-  labs(x = NULL, y = "Count") +
-  theme_minimal(base_size = 12)
+# SES -> quite representative, except for L3
+plot(as.factor(combinedDataCleaned$SES5))
+
+#Region -> region H sev
+plot(as.factor(combinedDataCleaned$Region))
+
+# Univariate variable distributions in population
+
+#TBD
 
 
 ```
