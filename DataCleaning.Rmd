@@ -15,18 +15,32 @@ install.packages("readr")
 install.packages("dplyr")
 library(readr)
 library(dplyr)
+library(openxlsx)
+
 ```
 
 Load Data Sets
 ```{r}
 # Team Data
-ConRAss <- read_csv("ConRAss.csv")
+ConRAss <- as.data.frame(read_csv("ConRAss.csv"))
 # Given Data
-dataA<-read.xlsx("A.xlsx")
-dataB<-read.xlsx("B.xlsx")
-dataP<-read.xlsx("P.xlsx")
-dataSE<-read.xlsx("SouthEast.xlsx")
+dataA<-as.data.frame(read.xlsx("A.xlsx"))
+dataB<-as.data.frame(read.xlsx("B.xlsx"))
+dataP<-as.data.frame(read.xlsx("P.xlsx"))
+dataSE<-as.data.frame(read.xlsx("SouthEast.xlsx"))
+dataPOP <- as.data.frame(readRDS("Pop.rds"))
 ```
+
+# Stacking given data
+```{r}
+combinedData <- bind_rows(dataA, dataB, dataP, dataSE)
+combinedDataCleaned <- combinedData %>%
+  mutate(PH=ifelse(PH=="Y", T,F)) %>%
+  mutate(MH=ifelse(MH=="Y", T,F))
+summary(combinedDataCleaned$PH)
+summary(combinedDataCleaned$MH)
+```
+
 
 # Clean Team Data First
 ```{r}
