@@ -16,7 +16,7 @@ Steps taken for data cleaning :
 -  ⁠We stacked the datasets together for using common column names (Region, mental health status, physical health status, age, gender  etc)
 -We also encoded the physical and mental data using  “Yes” = True, “No” = False 
 -All “N/A” for mental health and physical health were dropped
---
+--ss
 
 
 ## Q1 binomial regression
