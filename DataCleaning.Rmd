@@ -36,21 +36,23 @@ dataPOP <- as.data.frame(readRDS("Pop.rds"))
 combinedData <- bind_rows(dataA, dataB, dataP, dataSE)
 combinedDataCleaned <- combinedData %>%
   mutate(PH=ifelse(PH=="Y", T,F)) %>%
-  mutate(MH=ifelse(MH=="Y", T,F))
+  mutate(MH=ifelse(MH=="Y", T,F)) %>%
+  filter(!is.na(PH)) %>%
+  filter(!is.na(MH)) %>%
+  filter(!is.na(Gender))
+```
+
+Exploratory Analysis 
+```{r}
 summary(combinedDataCleaned$PH)
 summary(combinedDataCleaned$MH)
 ```
 
 
-# Clean Team Data First
 ```{r}
-# Remove NA from age
-
-
-# For Conditions - Yes = 1, No = 0
-
-
-# For Physical Health Isses: No = 0, Yes Sometimes = 1, Yes Often = 2
+write.csv(combinedDataCleaned,"combinedDataCleaned.csv", row.names = FALSE)
 ```
+
+
 
 
