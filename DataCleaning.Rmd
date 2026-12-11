@@ -1,0 +1,42 @@
+---
+title: "DataCleaning"
+author: "anisha tehim"
+date: "2026-12-11"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+Import Data Cleaning Libraries
+```{r}
+install.packages("readr")
+install.packages("dplyr")
+library(readr)
+library(dplyr)
+```
+
+Load Data Sets
+```{r}
+# Team Data
+ConRAss <- read_csv("ConRAss.csv")
+# Given Data
+dataA<-read.xlsx("A.xlsx")
+dataB<-read.xlsx("B.xlsx")
+dataP<-read.xlsx("P.xlsx")
+dataSE<-read.xlsx("SouthEast.xlsx")
+```
+
+# Clean Team Data First
+```{r}
+# Remove NA from age
+
+
+# For Conditions - Yes = 1, No = 0
+
+
+# For Physical Health Isses: No = 0, Yes Sometimes = 1, Yes Often = 2
+```
+
+
