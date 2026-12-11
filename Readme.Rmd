@@ -9,8 +9,19 @@ knitr::opts_chunk$set(echo = TRUE)
 
 ## Data cleaning 
 
-:
 
 ```{r }
+#Import csv file, ensure that your dataset csv is named the same 
 
+data<- read.csv("ConRAss 2.csv")
 ```
+
+## Q1 binomial regression
+
+## Q2 prevalence of health issues in the cohort
+
+## Q3 how representative the sample is compared to the population 
+
+
+
+
