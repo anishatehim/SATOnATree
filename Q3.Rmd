@@ -7,8 +7,6 @@ output: html_document
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE)
-library(ggplot2)
-library(dplyr)
 ```
 
 
@@ -28,14 +26,17 @@ combinedDataCleaned$Agebands <- cut(x = combinedDataCleaned$Age,
 
 # Univariate variable distributions in sample
 
-## Age -> less data for small age in sample
+## Age
 plot(combinedDataCleaned$Agebands)
 
-# SES -> quite representative, except for L3
+# SES 
 plot(as.factor(combinedDataCleaned$SES5))
 
-#Region -> region H sev
+#Region
 plot(as.factor(combinedDataCleaned$Region))
+
+#Gender
+plot(as.factor(combinedDataCleaned$Gender))
 
 # Univariate variable distributions in population
 
