@@ -9,3 +9,22 @@ output: html_document
 knitr::opts_chunk$set(echo = TRUE)
 ```
 
+# Libraries
+```{r}
+library(readr)
+```
+
+
+# Import Data
+```{r}
+combinedDataCleaned <- read_csv("combinedDataCleaned.csv")
+```
+
+# Binomial Regression
+```{r}
+binRegression <- glm(Belief ~ PH + MH + Age + Gender, 
+                 data = combinedDataCleaned,
+                 family = binomial(link = "logit"))
+summary(binRegression)
+```
+

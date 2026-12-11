@@ -7,21 +7,23 @@ date: "2026-12-11"
 knitr::opts_chunk$set(echo = TRUE)
 ```
 
+
 ## Data cleaning 
 
+Import all the relevant datasets {A,B,P,SouthEast,Your Team Dataset}, ensure they are named correctly locally so they can be imported via the scripts 
 
-```{r }
-#Import csv file, ensure that your dataset csv is named the same 
+Steps taken for data cleaning :
+-  ⁠We stacked the datasets together for using common column names (Region, mental health status, physical health status, age, gender  etc)
+-We also encoded the physical and mental data using  “Yes” = True, “No” = False 
+-All “N/A” for mental health and physical health were dropped
+--
 
-data<- read.csv("ConRAss 2.csv")
-```
 
 ## Q1 binomial regression
+ We fitted a binomial regression model for belief based on age, Mental health, phsyical health, 
+
 
 ## Q2 prevalence of health issues in the cohort
+we DID A 
 
-## Q3 how representative the sample is compared to the population 
-
-
-
-
+## Q3 how representative the sample is compared to the population
