@@ -1,0 +1,16 @@
+---
+title: "ReadMe file - SATOnATree"
+output: html_document
+date: "2026-12-11"
+---
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Data cleaning 
+
+:
+
+```{r }
+
+```
