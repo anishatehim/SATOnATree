@@ -1,0 +1,11 @@
+---
+title: "Q1"
+author: "anisha tehim"
+date: "2026-12-11"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
